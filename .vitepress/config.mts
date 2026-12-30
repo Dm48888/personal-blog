@@ -1,0 +1,1 @@
+import { defineConfig } from 'vitepress'; export default defineConfig({ lang: 'zh-CN', title: 'Dm48888 的笔记', description: '学习与实践的记录', themeConfig: { nav: [{ text: '首页', link: '/' }, { text: '学习笔记', link: '/notes' }, { text: '关于我', link: '/about' }], socialLinks: [{ icon: 'github', link: 'https://github.com/Dm48888' }], search: { provider: 'local' } } });

@@ -57,4 +57,5 @@ RAG 关注如何把检索到的资料提供给生成过程；Agent 关注围绕�
 .field-notes h1,.field-notes h2{font-weight:700}.field-notes h2{font-size:28px;line-height:1.3;margin:64px 0 24px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:80px}.field-notes p{font-size:17px;line-height:1.85;margin:0 0 1.2em}.field-notes h1+p,.field-notes h1+p+p{color:var(--muted)}
 .field-notes a{color:var(--accent);text-underline-offset:3px}.field-notes p a{text-decoration:underline}.field-notes a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.field-notes .header-anchor{opacity:0}.field-notes .header-anchor:before{content:"#";font-size:.5em;margin-left:.4em}.field-notes :hover>.header-anchor,.field-notes .header-anchor:focus-visible{opacity:1}
 .field-notes p:last-child{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}@media(max-width:600px){.field-notes{padding:48px 20px 72px}.field-notes h2{margin-top:48px}}
+.field-notes h3{margin:36px 0 12px;font-size:20px;line-height:1.4;font-weight:700;scroll-margin-top:80px}
 </style>

@@ -1,3 +1,10 @@
+---
+layout: page
+title: 学习笔记
+---
+
+<div class="field-notes">
+
 # 学习笔记
 
 这里记录 AI Agent、RAG 与工程应用的学习过程。内容会逐步补充。
@@ -19,3 +26,13 @@ RAG（检索增强生成）把检索与生成结合：先从数据中找出与�
 [参考：Microsoft Learn — Retrieval augmented generation (RAG) and indexes](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation)
 
 [返回首页](/)
+
+</div>
+
+<style>
+.field-notes{--ink:#24362f;--muted:#536b60;--line:#cedbd4;--accent:#267455;box-sizing:border-box;max-width:800px;margin:0 auto;padding:72px 24px 100px;color:var(--ink);overflow-wrap:anywhere}.dark .field-notes{--ink:#e1ebe5;--muted:#a8beb2;--line:#395147;--accent:#8bd4ad}
+.field-notes h1{font-size:clamp(36px,6vw,60px);line-height:1.1;letter-spacing:-.04em;margin:0 0 24px}.field-notes h1:before{content:"FIELD NOTES / LEARNING";display:block;font:600 12px/1.5 monospace;letter-spacing:.12em;color:var(--accent);margin-bottom:24px}
+.field-notes h1,.field-notes h2{font-weight:700}.field-notes h2{font-size:28px;line-height:1.3;margin:64px 0 24px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:80px}.field-notes p{font-size:17px;line-height:1.85;margin:0 0 1.2em}.field-notes h1+p,.field-notes h1+p+p{color:var(--muted)}
+.field-notes a{color:var(--accent);text-underline-offset:3px}.field-notes p a{text-decoration:underline}.field-notes a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.field-notes .header-anchor{opacity:0}.field-notes .header-anchor:before{content:"#";font-size:.5em;margin-left:.4em}.field-notes :hover>.header-anchor,.field-notes .header-anchor:focus-visible{opacity:1}
+.field-notes p:last-child{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}@media(max-width:600px){.field-notes{padding:48px 20px 72px}.field-notes h2{margin-top:48px}}
+</style>

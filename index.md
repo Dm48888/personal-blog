@@ -16,8 +16,7 @@ title: Dm48888 的笔记
 </header>
 <div class="lab-strip"><span>01 / 机械工程与管理</span><span>02 / AI AGENT</span><span>03 / RAG</span></div>
 <section class="lab-section"><p class="lab-kicker">01 / NOTES</p><h2>学习笔记</h2>
-<a class="note-row" href="/notes.html"><span>01</span><div><small>AI / 概念入门</small><h3>RAG：检索增强生成 ↗</h3><p>从检索、增强到生成，梳理基本流程与参考资料。</p></div></a></section>
-<footer class="lab-footer"><span>DM48888 / FIELD NOTES</span><span>持续记录，持续探索 →</span></footer></div>
+<p>这里从公开资料出发梳理概念：先看检索如何为回答提供资料，再看 Agent 如何结合规划、记忆与工具。两篇均为阅读笔记，不是项目实测。</p><a class="note-row" href="/notes.html#rag-入门-让回答参考资料"><span>01</span><div><small>RAG / 概念梳理</small><h3>RAG 入门：让回答参考资料 ↗</h3><p>从检索、增强到生成，梳理基本流程、引用与权限边界。</p></div></a><a class="note-row" href="/notes.html#agent-入门-从回答到行动"><span>02</span><div><small>AGENT / 概念梳理</small><h3>Agent 入门：从回答到行动 ↗</h3><p>围绕规划、记忆与工具，以及与 RAG 的关系展开。</p></div></a></section><section class="lab-section"><p class="lab-kicker">02 / QUESTIONS</p><h2>继续追问</h2><p>检索到的资料是否相关、能否核验？Agent 的工具调用如何设置边界，长任务中的错误如何发现与恢复？这些问题是后续学习的线索。</p><p><a href="/about.html">了解我与这个站点 →</a></p></section><footer class="lab-footer"><span>DM48888 / FIELD NOTES</span><span>持续记录，持续探索 →</span></footer></div>
 
 <style>
 .lab{--accent:#28785f;max-width:1060px;margin:0 auto;padding:42px 24px 80px;color:var(--vp-c-text-1)}.dark .lab{--accent:#8ad8bb}.lab a{color:inherit;text-decoration:none}.lab a:hover{color:var(--accent)}.lab a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}

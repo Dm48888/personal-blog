@@ -3,6 +3,8 @@ layout: page
 title: RAG 分块大小如何影响检索？
 ---
 
+<div class="field-notes">
+  
 # RAG 分块大小如何影响检索？
 
 同一份文档、同一组问题，只改变分块大小，检索命中会怎样变化？这个问题看似是在调一个参数，实际涉及两种相反的需求：既要把答案附近的上下文保留下来，也要避免把大量无关文字一起送给模型。
@@ -43,3 +45,5 @@ Bhat 等人在长文档检索研究中，用 LlamaIndex 将文档按 64、128、
 Bhat 等，Rethinking Chunk Size for Long-Document Retrieval: A Multi-Dataset Analysis，2025。[论文](https://arxiv.org/html/2505.21700v1)
 
 Smith 与 Troynikov，Evaluating Chunking Strategies for Retrieval，Chroma，2024。[研究报告](https://www.trychroma.com/research/evaluating-chunking)
+
+</div>

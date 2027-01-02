@@ -17,7 +17,7 @@ title: RAG 分块大小如何影响检索？
 
 ## 已有研究给出的对照
 
-Bhat 等人在长文档检索研究中，用 LlamaIndex 将文档按 64、128、256、512 和 1024 token 固定切分，设为无重叠；随后使用 Stella 或 Snowflake 嵌入模型、余弦相似度和 top-k 检索，比较 Recall@k。下表摘录 Stella 设置下的 R@5（前 5 个结果的召回指标），数字越高表示该研究中相关块的召回更好。
+Bhat 等人在长文档检索研究中，用 LlamaIndex 将文档按 64、128、256、512 和 1024 token 固定切分，设为无重叠；随后使用 Stella 或 Snowflake 嵌入模型、余弦相似度和 top-k 检索，比较 Recall@k。下文摘录 Stella 设置下的 R@5（前 5 个结果的召回指标），数字越高表示该研究中相关块的召回更好。
 
 NarrativeQA：64 token 时 R@5 为 0.1079；1024 token 时为 0.2695，大块更高。
 
